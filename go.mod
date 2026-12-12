@@ -1,6 +1,6 @@
 module jellyfin-sonarr-unwatcher
 
-go 1.27.4
+go 1.27.5
 
 require github.com/llxisdsh/pb v1.5.25
 
